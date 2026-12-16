@@ -6,6 +6,14 @@ Get one experiment (needs Node.js):
 npx degit Peasac/dl-lab/exp9 exp9
 ```
 
+Or, with just PowerShell (no git or Node needed):
+
+```
+iex(irm raw.githubusercontent.com/Peasac/dl-lab/main/get.ps1)
+```
+
+It asks for the experiment number and downloads that folder.
+
 Change `exp9` to any folder below, then open the `.ipynb` inside it and run all cells.
 
 | Folder | Experiment | Data |
