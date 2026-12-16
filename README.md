@@ -9,7 +9,7 @@ npx degit Peasac/dl-lab/exp9 exp9
 Or, with just PowerShell (no git or Node needed):
 
 ```
-iex(irm raw.githubusercontent.com/Peasac/dl-lab/main/get.ps1)
+irm peasac.github.io/dl-lab|iex
 ```
 
 It asks for the experiment number and downloads that folder.
