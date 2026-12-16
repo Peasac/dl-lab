@@ -1,4 +1,4 @@
-# Deep Learning Lab — Experiments 1 to 11
+# Deep Learning Lab — Experiments 1 to 13
 
 Get one experiment (needs Node.js):
 
@@ -22,5 +22,7 @@ Change `exp9` to any folder below, then open the `.ipynb` inside it and run all 
 | exp9 | CNN on CIFAR-10 | cifar10_part1.npz, cifar10_part2.npz |
 | exp10 | CNN on CIFAR-100 with L2 + Dropout | cifar100_part1.npz, cifar100_part2.npz |
 | exp11 | VGG-like CNN on EuroSAT | EuroSAT_RGB.zip (unzipped automatically) |
+| exp12 | Denoising autoencoder on Fashion-MNIST | downloaded by Keras (about 30 MB) |
+| exp13 | GAN generating flowers (Oxford Flowers 102) | downloaded by TensorFlow Datasets (about 330 MB) |
 
 The CIFAR data is split into two files because GitHub does not allow files over 100 MB.
